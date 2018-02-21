@@ -54,6 +54,8 @@ java -javaagent:authlib-injector-1.1.13-c7866c1.jar=http://skin.test/api/yggdras
 
 那可不关我事，用上面那些支持直接修改 API 地址的启动器去吧。
 
+另外，如果你是自己写启动器的选手的话，那么直接把原本正版登录的 `https://authserver.mojang.com` 替换成 `你的皮肤站地址/api/yggdrasil/authserver` 就可以了。
+
 ## ☑️ 为游戏本体加载 authlib-injector
 
 除了启动器，我们还必须为 Minecraft 游戏本体加载 authlib-injector。这一步是通过修改 Minecraft 启动时的 JVM 参数来实现的，一般启动器都有提供添加自定义 JVM 参数的功能。
