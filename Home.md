@@ -1,7 +1,7 @@
 Welcome to the yggdrasil-api wiki!
 
 对本插件更详细的描述在这里：
-- [【外置登录】利用 Blessing Skin 皮肤站的 Yggdrasil API 插件实现外置登录功能](http://www.mcbbs.net/thread-718219-1-1.html)
+- [利用 Blessing Skin 皮肤站的 Yggdrasil API 插件实现外置登录功能](http://www.mcbbs.net/thread-718219-1-1.html)
 - [又是一种 Minecraft 外置登录解决方案：自行实现 Yggdrasil API](https://blessing.studio/minecraft-yggdrasil-api-third-party-implementation/)
 
 # 🙃 使用前请仔细阅读本 wiki 内容
