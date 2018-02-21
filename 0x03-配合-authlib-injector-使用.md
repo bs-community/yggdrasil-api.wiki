@@ -10,7 +10,7 @@
 
 - 启动器
 - Minecraft 游戏本体
-- Minecraft 服务端（必须 `online-mode=on`）
+- Minecraft 服务端（必须 `online-mode=true`）
 
 **三者均加载了 authlib-injector 且使用相同的配置。**
 
