@@ -5,7 +5,7 @@
 目前已知的直接支持 authlib-injector 的启动器有：
 
 - **[推荐]** [HMCL3](http://www.mcbbs.net/thread-142335-1-1.html) 👍👍👍
-- [已停止维护] [MCCL (ChocolaLauncher)](http://www.mcbbs.net/thread-627838-1-1.html)
+- [已弃坑] [MCCL (ChocolaLauncher)](http://www.mcbbs.net/thread-627838-1-1.html)
 - [PML 像素启动器](https://pml.timewk.cn/)
 
 这些启动器可以直接设定登录时使用的 Yggdrasil API 地址。如果你知道其他更多支持此功能的启动器，可以联系我添加到此列表中。
