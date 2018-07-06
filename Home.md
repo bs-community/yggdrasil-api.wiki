@@ -12,11 +12,13 @@ Welcome to the yggdrasil-api wiki!
 - [0x04 常见错误 Troubleshooting](https://github.com/printempw/yggdrasil-api/wiki/0x04-%E5%B8%B8%E8%A7%81%E9%94%99%E8%AF%AF-Troubleshooting)
 - [0x05 从登录插件迁移至本方案](https://github.com/printempw/yggdrasil-api/wiki/0x05-%E4%BB%8E%E7%99%BB%E5%BD%95%E6%8F%92%E4%BB%B6%E8%BF%81%E7%A7%BB%E8%87%B3%E6%9C%AC%E6%96%B9%E6%A1%88)
 
-# 🤔 提问
+# 🤔 寻求帮助
 
-首先请确保【你自己确实无法解决此问题】。
+提问之前请确保你已经阅读过本 wiki 中的**所有条目**，并且确认【你自己确实无法解决此问题】。
 
-你可以加入 QQ 群 573741451 或者发送邮件至 h#prinzeugen.net。
+提问时，请打开插件的「记录详细日志」开关，复现问题后，在提问的同时提供可用的日志文件（日志位于 `皮肤站根目录/storage/logs/yggdrasil.log`，其中可能含有敏感信息，请不要将其发送给你不信任的人）。
+
+你可以加入 QQ 群 573741451 寻求帮助，或者发送邮件至 h#prinzeugen.net。
 
 # 😉 BUG 反馈
 
