@@ -92,6 +92,8 @@ unable to fetch metadata: java.io.IOException: Server returned HTTP response cod
 
 如果你将原本皮肤站的 API Root 修改为上面提供的「样例 Yggdrasil API」后**可以**正常进入游戏、加载皮肤、加入服务器的话，那就说明你遇到的问题出在**皮肤站**上，请联系我们排查错误。如果使用了样例 API 后问题**依然存在**，即说明你的问题是启动器、客户端或是游戏服务端的错误配置导致的，请参照本 Wiki 的配置教程重新进行相关的配置。
 
+![2018-07-06_21.40.19.png](https://i.loli.net/2018/07/07/5b3f99f2e9128.png)
+
 P.S. 另一个可用的样例 API 是 `https://skin.prinzeugen.net/api/yggdrasil`，你可以使用 BS 演示站的账号进行登录测试。
 
 ## 😥 寻求帮助
