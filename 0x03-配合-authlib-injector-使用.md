@@ -10,9 +10,13 @@
 
 这些启动器可以直接设定登录时使用的 Yggdrasil API 地址。如果你知道其他更多支持此功能的启动器，可以联系我添加到此列表中。
 
-以 HMCL3 为例：
+👉 以 HMCL3 为例：
 
 ![hmcl3-tutorial](https://i.imgur.com/YC47PWh.png)
+
+👉 以 MCCL 为例：
+
+![mccl-tutorial](https://i.imgur.com/uvRNC6U.png)
 
 ## ☑️ 为游戏服务端加载 authlib-injector
 
