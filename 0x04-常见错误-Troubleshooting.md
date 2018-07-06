@@ -1,5 +1,11 @@
 如果你遇到了问题，在求助之前请务必检查以下几个项目：
 
+## ☑️ 你所使用的皮肤站插件是否是最新版本
+
+很有可能你遇到的问题已经在 [最新版本](https://github.com/bs-community/yggdrasil-api/blob/master/CHANGELOG.md) 中修复过了。
+
+同理，请检查你的启动器（譬如 [HMCL3](https://ci.huangyuhui.net/job/HMCL/)）是否是最新版本。
+
 ## ☑️ 启动器是否配置正确
 
 如果配置正确了，你应该可以：
