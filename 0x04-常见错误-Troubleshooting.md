@@ -55,7 +55,19 @@
 
 ## 🙃 常见问题
 
-### 1. 皮肤无法加载
+### 1. Server returned HTTP response code: 403
+
+如果你在加载 authlib-injector 时看到如下报错：
+
+```
+unable to fetch metadata: java.io.IOException: Server returned HTTP response code: 403 for URL: xxx
+```
+
+这说明你的服务器屏蔽了可疑 UA 或是可疑 HTTP Header 的访问。请检查你的 Web 服务器或者 CDN 配置中是否提供了类似的选项。
+
+在 CloudFlare 中，此选项被称为 Browser Integrity Check（位于 `Firewall > Web Application Firewall > Browser Integrity Check`），请关闭它。其他 CDN 服务商也有可能默认启用了类似的规则，请检查。
+
+### 2. 皮肤无法加载
 
 如果你能够进入游戏却无法加载皮肤的话，请检查：
 
@@ -68,7 +80,7 @@
 
 注意，此方法不支持【高清皮肤 / 披风】，如确实有需要，请使用 CSL 等皮肤 Mod。
 
-### 2. 无法进入服务器
+### 3. 无法进入服务器
 
 一般来说这说明你游戏客户端、游戏服务端或者皮肤站的 Yggdrasil API 出现了问题。为了快速定位问题、减少排查所需的时间，你可以使用我们提供的「样例 Yggdrasil 认证服务器」来确认你遇到的问题是出现在启动器、游戏客户端，或者是游戏服务端上。
 
