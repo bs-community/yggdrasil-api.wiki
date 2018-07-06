@@ -4,13 +4,15 @@
 
 目前已知的直接支持 authlib-injector 的启动器有：
 
-- [HMCL3](http://www.mcbbs.net/thread-142335-1-1.html)
-- [MCCL](http://www.mcbbs.net/thread-627838-1-1.html)（已停止维护）
+- **[推荐]** [HMCL3](http://www.mcbbs.net/thread-142335-1-1.html) 👍👍👍
+- [已停止维护] [MCCL (ChocolaLauncher)](http://www.mcbbs.net/thread-627838-1-1.html)
 - [PML 像素启动器](https://pml.timewk.cn/)
 
-这些启动器可以直接设定登录时使用的 Yggdrasil API 地址。如果你知道其他更多支持此功能的启动器，可以开个 issue 叫我添加进这个列表中。
+这些启动器可以直接设定登录时使用的 Yggdrasil API 地址。如果你知道其他更多支持此功能的启动器，可以联系我添加到此列表中。
 
-以 HMCL3 为例，你需要选择登录方式“authlib-injector 登录”，并将皮肤站添加为验证服务器。验证服务器的 URL 为 `<你的皮肤站地址>/api/yggdrasil`，例如 `https://skin.prinzeugen.net/api/yggdrasil`。
+以 HMCL3 为例：
+
+![hmcl3-tutorial](https://i.imgur.com/YC47PWh.png)
 
 ## ☑️ 为游戏服务端加载 authlib-injector
 
