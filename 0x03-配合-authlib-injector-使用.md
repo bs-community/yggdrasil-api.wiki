@@ -26,9 +26,9 @@
 
 需要注意的是，authlib-injector 是通过 JVM 的 `-javaagent` 参数来实现运行时字节码替换的，所以你必须保证：
 
-- 启动器支持自定义 Yggdrasil API
-- Minecraft 游戏本体加载了 authlib-injector
-  - 如果您使用 HMCL3，此项工作已由启动器自动完成。
+- 启动器支持使用自定义 Yggdrasil API 进行认证
+- Minecraft 游戏本体正确加载了 authlib-injector
+  - 如果你使用的是 HMCL3，此项工作已由启动器自动完成
 - Minecraft 服务端加载了 authlib-injector（必须 `online-mode=true`）
 
 **以上三者必须使用同一个 Yggdrasil API。**
@@ -47,4 +47,4 @@
 
 ![Snipaste_2018-02-21_22-58-37.png](https://i.loli.net/2018/02/21/5a8d89606b803.png)
 
-如果没有，那很遗憾，请你阅读下一篇文章来排除可能的错误原因。
+如果没有，那很遗憾，请参阅 [0x04 常见错误 Troubleshooting](https://github.com/bs-community/yggdrasil-api/wiki/0x04-%E5%B8%B8%E8%A7%81%E9%94%99%E8%AF%AF-Troubleshooting) 来排除可能的错误原因。
