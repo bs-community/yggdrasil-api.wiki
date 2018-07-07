@@ -20,7 +20,33 @@
 
 ## ☑️ 为游戏服务端加载 authlib-injector
 
-请参照 [Wiki - 在 Minecraft 服务端使用 authlib-injector](https://github.com/to2mbn/authlib-injector/wiki/%E5%9C%A8Minecraft%E6%9C%8D%E5%8A%A1%E7%AB%AF%E4%BD%BF%E7%94%A8authlib-injector)。
+> **注意：**
+>
+> 使用本外置登录方案，你必须在 `server.properties` 中将 `online-mode` 设置为 `true`。
+
+如何修改服务器启动参数请参照：[Wiki - 在 Minecraft 服务端使用 authlib-injector](https://github.com/to2mbn/authlib-injector/wiki/%E5%9C%A8Minecraft%E6%9C%8D%E5%8A%A1%E7%AB%AF%E4%BD%BF%E7%94%A8authlib-injector)。
+
+**🙋 举个栗子：**
+
+用于启动 Minecraft 服务端的脚本一般来说是长这样的（使用 `.bat` 文件的用户请使用文本编辑器打开修改。你的启动命令可能与示例有些不同，这是正常的。在你自己的启动命令中能找到类似 `-jar xxx.jar` 的部分即可）：
+
+```
+java -Xmx1024M -Xms1024M -jar minecraft_server.1.12.2.jar nogui
+```
+
+接下来请在启动命令中**正确的位置**（`-jar xxx.jar` 之前）插入 [`-javaagent`](https://github.com/yushijinhun/authlib-injector/wiki/%E5%90%AF%E5%8A%A8%E5%99%A8%E6%8A%80%E6%9C%AF%E8%A7%84%E8%8C%83#%E6%B7%BB%E5%8A%A0-jvm-%E5%8F%82%E6%95%B0) 参数。
+
+假设：
+
+- 你下载到了文件名为 `authlib-injector-1.1.18-daa6fb4.jar` 的文件
+- 并将其放到了与服务端核心 `minecraft_server.1.12.2.jar` 相同的目录下
+- 你的 Yggdrasil 服务器 API Root 为 `https://example.com/api/yggdrasil`
+
+那么你应该将上面的示例启动命令修改为这样：
+
+```
+java -Xmx1024M -Xms1024M -javaagent:authlib-injector-1.1.18-daa6fb4.jar=https://example.com/api/yggdrasil -jar minecraft_server.1.12.2.jar nogui
+```
 
 ## ☑️ 正确加载 authlib-injector
 
