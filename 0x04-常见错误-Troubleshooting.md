@@ -22,9 +22,12 @@
 如果你正在使用其他启动器，请你打开该启动器的【查看日志 / 显示日志】选项后再重新启动游戏（`.minecraft/logs/latest.log` 中是不会有这部分的日志的，还请注意），观察启动日志中是否出现如下字样：
 
 ```
-[authlib-injector] transform [https://sessionserver.mojang.com/session/minecraft/profile/] to [http://skin.test/api/yggdrasil/sessionserver/session/minecraft/profile/]
-[authlib-injector] transform [https://sessionserver.mojang.com/session/minecraft/join] to [http://skin.test/api/yggdrasil/sessionserver/session/minecraft/join]
-[authlib-injector] transform [https://sessionserver.mojang.com/session/minecraft/hasJoined] to [http://skin.test/api/yggdrasil/sessionserver/session/minecraft/hasJoined]
+[authlib-injector] launched from premain
+[authlib-injector] api root: https://skin.test/api/yggdrasil
+[authlib-injector] fetching metadata
+[authlib-injector] transform [https://sessionserver.mojang.com/session/minecraft/profile/] to [https://skin.test/api/yggdrasil/sessionserver/session/minecraft/profile/]
+[authlib-injector] transform [https://sessionserver.mojang.com/session/minecraft/join] to [https://skin.test/api/yggdrasil/sessionserver/session/minecraft/join]
+[authlib-injector] transform [https://sessionserver.mojang.com/session/minecraft/hasJoined] to [https://skin.test/api/yggdrasil/sessionserver/session/minecraft/hasJoined]
 ```
 
 如果有，就说明你已经正确加载了 authlib-injector。如果没有，请重新配置你启动器中的 JVM 参数。
@@ -40,9 +43,12 @@
 同上，如果服务端正确加载了 authlib-injector 的话，你应该可以在控制台看到如下输出：
 
 ```
-[22:56:36] [main/INFO]: [STDERR]: [authlib-injector] transform [https://sessionserver.mojang.com/session/minecraft/profile/] to [http://skin.test/api/yggdrasil/sessionserver/session/minecraft/profile/]
-[22:56:36] [main/INFO]: [STDERR]: [authlib-injector] transform [https://sessionserver.mojang.com/session/minecraft/join] to [http://skin.test/api/yggdrasil/sessionserver/session/minecraft/join]
-[22:56:36] [main/INFO]: [STDERR]: [authlib-injector] transform [https://sessionserver.mojang.com/session/minecraft/hasJoined] to [http://skin.test/api/yggdrasil/sessionserver/session/minecraft/hasJoined]
+[authlib-injector] launched from premain
+[authlib-injector] api root: https://skin.test/api/yggdrasil
+[authlib-injector] fetching metadata
+[22:56:36] [main/INFO]: [STDERR]: [authlib-injector] transform [https://sessionserver.mojang.com/session/minecraft/profile/] to [https://skin.test/api/yggdrasil/sessionserver/session/minecraft/profile/]
+[22:56:36] [main/INFO]: [STDERR]: [authlib-injector] transform [https://sessionserver.mojang.com/session/minecraft/join] to [https://skin.test/api/yggdrasil/sessionserver/session/minecraft/join]
+[22:56:36] [main/INFO]: [STDERR]: [authlib-injector] transform [https://sessionserver.mojang.com/session/minecraft/hasJoined] to [https://skin.test/api/yggdrasil/sessionserver/session/minecraft/hasJoined]
 ```
 
 如果没有，请参照 [Wiki - 为游戏服务端加载 authlib-injector](https://github.com/bs-community/yggdrasil-api/wiki/0x03-%E9%85%8D%E5%90%88-authlib-injector-%E4%BD%BF%E7%94%A8#%EF%B8%8F-%E4%B8%BA%E6%B8%B8%E6%88%8F%E6%9C%8D%E5%8A%A1%E7%AB%AF%E5%8A%A0%E8%BD%BD-authlib-injector) 重新进行配置。
@@ -86,7 +92,7 @@ unable to fetch metadata: java.io.IOException: Server returned HTTP response cod
 
 **使用方法：**
 
-1. 使用 `https://example.yggdrasil.yushi.moe` 作为 API Root 填入启动器、客户端以及游戏服务端的配置中（也就是把之前你配置中的 `http://皮肤站地址/api/yggdrasil` 修改为 `https://example.yggdrasil.yushi.moe`）；
+1. 使用 `https://example.yggdrasil.yushi.moe` 作为 API Root 填入启动器、客户端以及游戏服务端的配置中（也就是把之前你配置中的 `https://皮肤站地址/api/yggdrasil` 修改为 `https://example.yggdrasil.yushi.moe`）；
 2. 使用邮箱 `test2@to2mbn.org` 与密码 `222222` 登录并启动游戏；
 3. 尝试进入服务器。
 
