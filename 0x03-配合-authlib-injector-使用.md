@@ -23,6 +23,8 @@
 > **注意：**
 >
 > 使用本外置登录方案，你必须在 `server.properties` 中将 `online-mode` 设置为 `true`。
+>
+> 如果你正在使用 BungeeCord，那么在所有服务端上都需要加载 authlib-injector，但应只有 BungeeCord 打开 `online-mode`，其它服务端应关闭 `online-mode`。
 
 如何修改服务器启动参数请参照：[Wiki - 在 Minecraft 服务端使用 authlib-injector](https://github.com/to2mbn/authlib-injector/wiki/%E5%9C%A8Minecraft%E6%9C%8D%E5%8A%A1%E7%AB%AF%E4%BD%BF%E7%94%A8authlib-injector)。
 
