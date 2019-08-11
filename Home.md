@@ -16,10 +16,10 @@ Welcome to the yggdrasil-api wiki!
 
 提问之前请确保你已经阅读过本 wiki 中的**所有条目**，并且确认【你自己确实无法解决此问题】。
 
-提问时，请打开插件的「记录详细日志」开关，复现问题后，在提问的同时提供可用的日志文件（日志位于 `皮肤站根目录/storage/logs/yggdrasil.log`，其中可能含有敏感信息，请不要将其发送给你不信任的人）。
+提问前，请在皮肤站的 .env 文件中添加 `YGG_VERBOSE_LOG` 一项并将值设置为 `true` 以开启「记录详细日志」功能（问题解决后记得关闭）。复现问题后，在提问的同时提供可用的日志文件（日志位于 `皮肤站根目录/storage/logs/yggdrasil.log`，其中可能含有敏感信息，请不要将其发送给你不信任的人）。
 
-你可以加入 QQ 群 573741451 寻求帮助，或者发送邮件至 h#prinzeugen.net。
+你可以加入 QQ 群 [573741451](https://jq.qq.com/?_wv=1027&k=58jXtLn) 或者 Telegram 群组 [@bs_community](https://t.me/blessing_skin) 寻求帮助。
 
 # 😉 BUG 反馈
 
-请在本 repo 提一个 issue，或者发邮件给我。
+请在本仓库提一个 Issue 并详细说明这个 Bug，必要时带上日志。
